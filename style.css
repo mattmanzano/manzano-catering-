@@ -1,0 +1,162 @@
+nav {
+    background: #1F3A5F;
+   
+
+}
+
+.navbar a {
+  color: azure;
+}
+
+.navbar .dropdown-item{
+
+  color:black;
+}
+
+
+.hero {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("piic/mainpic.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 120px 0;
+}
+
+.packages .card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+.bday {
+  background-color: #1f3a5f;
+  padding: 50px 0;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("piic/birthday.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 120px 0;
+
+}
+
+
+
+.wed {
+  background-color: #1f3a5f;
+  padding: 50px 0;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("piic/wedding.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 120px 0;
+
+}
+
+.corp {
+  background-color: #1f3a5f;
+  padding: 50px 0;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("piic/corporate.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 120px 0;
+
+}
+
+.menu {
+  background-color: #1f3a5f;
+  padding: 50px 0;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("piic/menu.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 120px 0;
+}
+
+.eventgallery {
+  background-color: #1f3a5f;
+  padding: 50px 0;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("piic/eventgallery.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 120px 0;
+}
+
+.contact {
+  display: flex;
+  align-items: center;
+  min-height: 40vh;
+}
+
+.contact .container{
+  width: 100%;
+}
+
+.faq-header{
+  background-color: #081932;
+  padding: 60px 0;
+}
+
+.appetizers{
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("piic/appetizers.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.drinks {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("piic/drinks.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.sides {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("piic/sides.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.main {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("piic/main.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.kiddie {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("piic/kiddie.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.desserts {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("piic/dessert.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.cakes {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("piic/cake.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.booth {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("piic/booth.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.gallery img {
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+}
+
+footer {
+  background-color: #081932;
+}
+
+main {
+  min-height: 70vh;
+  flex-grow: 1;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
